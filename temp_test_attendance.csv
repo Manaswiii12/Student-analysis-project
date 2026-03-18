@@ -1,0 +1,4 @@
+student_id,subject_code,date,status,semester,academic_year
+STU001,MATH101,2023-09-10,present,Fall 2023,2023-24
+STU001,NEW101,2023-09-11,absent,Fall 2023,2023-24
+STU002,NEW101,2023-09-11,present,Fall 2023,2023-24

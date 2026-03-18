@@ -1,0 +1,13 @@
+student_id,name,email,class,section,date_of_birth
+STU011,John Doe,john.doe@email.com,Grade 10,A,2005-05-15
+STU012,Jane Smith,jane.smith@email.com,Grade 10,A,2005-08-22
+STU013,Mike Johnson,mike.johnson@email.com,Grade 10,B,2005-03-10
+STU014,Sarah Wilson,sarah.wilson@email.com,Grade 10,B,2005-11-05
+STU015,Tom Brown,tom.brown@email.com,Grade 10,A,2005-09-18
+STU016,Lisa Davis,lisa.davis@email.com,Grade 10,B,2005-04-30
+STU017,Alex Miller,alex.miller@email.com,Grade 10,A,2005-12-12
+STU018,Emma Taylor,emma.taylor@email.com,Grade 10,B,2005-06-25
+STU019,Chris Lee,chris.lee@email.com,Grade 10,A,2005-08-14
+STU020,Anna Chen,anna.chen@email.com,Grade 10,B,2005-02-28
+
+
